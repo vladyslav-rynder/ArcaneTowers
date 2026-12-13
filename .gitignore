@@ -1,0 +1,49 @@
+# Ignore everything at project root by default
+/*
+
+# Explicitly allow only required root folders and files
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/.gitignore
+!/README.md
+
+# Ignore Unity & IDE caches/builds everywhere
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

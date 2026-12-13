@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: 8cd1df641df8e4ea6a51c64ca64f3753
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - cardSelect: {fileID: 8300000, guid: 455c9a531887a473d94205c850b494ec, type: 3}
+  - cardNoEnergy: {instanceID: 0}
+  - spawnWarrior: {instanceID: 0}
+  - spawnArcher: {instanceID: 0}
+  - spawnGolem: {instanceID: 0}
+  - spawnDrone: {instanceID: 0}
+  - attackWarrior: {instanceID: 0}
+  - attackArcher: {instanceID: 0}
+  - attackGolem: {instanceID: 0}
+  - attackDrone: {instanceID: 0}
+  - towerShotMain: {instanceID: 0}
+  - towerShotSide: {instanceID: 0}
+  - towerDestroy: {instanceID: 0}
+  - spellFireball: {instanceID: 0}
+  - spellHeal: {instanceID: 0}
+  - bgmBattle: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
